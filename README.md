@@ -97,7 +97,7 @@ The code uses `google/gemini-3.1-pro-preview` through `https://openrouter.ai/api
 bun install --frozen-lockfile
 bun test
 bunx tsc --noEmit
-bash -n install.sh video-titles
+for f in install.sh video-titles; do bash -n "$f"; done
 ```
 
 With PowerShell installed, run `pwsh -NoProfile -File tests/install-lib.Tests.ps1` too. CI runs the Bun tests and TypeScript checks, then parses every PowerShell script and tests installer helpers on Windows. Tests use mocked API responses and do not need a key, model downloads or hardware.
